@@ -4,7 +4,7 @@ game 'gta5'
 name 'forge-npwd-garage'
 description 'Forge Garage application and notifications for Forge NPWD'
 author 'ForgeBox - PierreMoraes'
-version '1.0.2'
+version '1.0.3'
 
 shared_scripts { '@pr_bridge/init.lua', '@forge-npwd/compat/app.lua', 'config.lua' }
 
